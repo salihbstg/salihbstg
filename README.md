@@ -26,8 +26,8 @@ Currently, I'm improving my skills in Spring Security and deployment processes.
 | Project | Description | Technologies | Link |
 |--------|-------------|--------------|------|
 | **Car Service Frontend** | Frontend for the shop management system | React, Vite, JavaScript | [GitHub](https://github.com/salihbstg/car-shop-frontend) |
-| **Car Service API** | A car management REST API built with clean layered architecture and advanced filtering support. | Spring Boot, Java, PostgreSQL | [GitHub](https://github.com/salihbstg/car-shop-api) |
-| **Nova Shop API** | A shop management system currently under development. | Spring Boot, Spring Security, Exception Handling, JWT, PostgreSQL | [GitHub](https://github.com/salihbstg/novashop-backend) |
+| **Car Service API** | A car management REST API built with clean layered architecture and advanced filtering support. | Spring Boot, Java, PostgreSQL | [GitHub](https://github.com/salihbstg/car-shop-api) | [OpenApi](https://38.3.137.10:8443/swagger-ui/index.html)
+| **Nova Shop API** | A shop management system currently under development. | Spring Boot, Spring Security, Exception Handling, JWT, PostgreSQL | [GitHub](https://github.com/salihbstg/novashop-backend) | [OpenApi](https://38.3.137.10/swagger-ui/index.html)
 | **Micro Shop API** | A simple shop management system | Spring Boot, Java, PostgreSQL | [GitHub](https://github.com/salihbstg/car-shop-frontend) |
 | **Billing Demo API** | A simple billing management system | Spring Boot, Java, PostgreSQL | [GitHub](https://github.com/salihbstg/billing-demo) |
 | **Techcareer Project** | Bootcamp backend project | Spring Boot, Java, PostgreSQL | [GitHub](https://github.com/salihbstg/techcareer-my-project) |
