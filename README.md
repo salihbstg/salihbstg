@@ -44,9 +44,9 @@ I'm continuously improving my skills by building real-world projects and explori
 
 | Project | Description | Technologies | Links |
 |---|---|---|---|
-| **Car Service API** | Car management REST API with layered architecture and advanced filtering. | Java, Spring Boot, PostgreSQL | [GitHub](https://github.com/salihbstg/car-shop-api) · [Swagger](https://38.3.137.10:8443/swagger-ui/index.html) |
+| **Car Service API** | Car management REST API with layered architecture and advanced filtering. | Java, Spring Boot, PostgreSQL | [GitHub](https://github.com/salihbstg/car-shop-api) · [Swagger](https://carshop.salihbastug.tr/swagger-ui/index.html) |
 | **Car Service Frontend** | Frontend application for a car service management system. | React, Vite, JavaScript | [GitHub](https://github.com/salihbstg/car-shop-frontend) |
-| **Nova Shop API** | Shop management backend with authentication and authorization. | Spring Boot, Spring Security, JWT, PostgreSQL | [GitHub](https://github.com/salihbstg/novashop-backend) · [Swagger](https://38.3.137.10/swagger-ui/index.html) |
+| **Nova Shop API** | Shop management backend with authentication and authorization. | Spring Boot, Spring Security, JWT, PostgreSQL | [GitHub](https://github.com/salihbstg/novashop-backend) · [Swagger](https://novashop.salihbastug.tr/swagger-ui/index.html) |
 | **Micro Shop API** | Shop management application built with a backend-focused architecture. | Java, Spring Boot, PostgreSQL | [GitHub](https://github.com/salihbstg/car-shop-frontend) |
 | **Billing Demo API** | Billing and invoice management REST API. | Java, Spring Boot, PostgreSQL | [GitHub](https://github.com/salihbstg/billing-demo) |
 | **Techcareer Project** | Backend application developed during a software development bootcamp. | Java, Spring Boot, PostgreSQL | [GitHub](https://github.com/salihbstg/techcareer-my-project) |
