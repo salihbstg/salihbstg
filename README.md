@@ -20,24 +20,33 @@ I'm continuously improving my skills by building real-world projects and explori
 ## 🛠️ Tech Stack
 
 **Backend**
-- Java, Spring Boot
-- Spring Data JPA, Hibernate
+- Java, Spring Boot, Node.js, NestJS
+- TypeScript, JavaScript (ES6+)
+- Spring Data JPA, Hibernate, TypeORM
 - Spring Security, JWT
 - RESTful API Development
-- Microservices Architecture
+- Microservices & Modular Monolith Architecture
 
 **Database**
 - PostgreSQL, MySQL, MSSQL, H2
 
 **Frontend**
-- React, JavaScript (ES6+)
-- HTML5, CSS3
-- Bootstrap, Tailwind CSS
+- React, HTML5, CSS3
+- Tailwind CSS, Bootstrap
+- Vite
+- TanStack Query
+- React Router
+- shadcn/ui
 
-**Tools & Other Technologies**
+**DevOps & Tools**
+- Docker, Docker Compose
+- Nginx, Linux (Ubuntu)
 - Git, GitHub
-- Docker
-- Maven
+- Maven, npm
+
+**Integrations & Other Technologies**
+- Cloudinary
+- Resend
 - C#
 
 ## 📂 Featured Projects
